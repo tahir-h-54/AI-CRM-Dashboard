@@ -6,6 +6,9 @@ import {connectDB} from "./config/db.js";
 import {notFound ,errorHandler} from "./middleware/error.middleware.js";
 import authRoutes from "./routes/auth.routes.js"
 import leadRoutes from "./routes/lead.routes.js"
+import contactRoutes from "./routes/contact.routes.js"
+import noteRoutes from "./routes/note.routes.js"
+import taskRoutes from "./routes/task.routes.js"
 
 const app = express();
 
@@ -19,7 +22,10 @@ if(process.env.NODE_ENV !== "development") app.use(morgan("dev"));
 
 app.get("/api/health", (req,res) => res.json({success:true, status: "Server is running soomthly", service: "TTP CRM API"}));
 app.use("/api/auth", authRoutes);
-app.use("/api/lead", leadRouter);
+app.use("/api/lead", leadRoutes);
+app.use("/api/contact", contactRoutes)
+app.use("/api/notes", noteRoutes)
+app.use("/api/tasks", taskRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

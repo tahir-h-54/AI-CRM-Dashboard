@@ -1,6 +1,6 @@
 import {Router} from "express";
-import {register, login, getMe, updateProlife,} from "../controllers/auth.controller";
-import {protect} from "../middleware/auth.middleware";
+import {register, login, getMe, updateProlife,} from "../controllers/auth.controller.js";
+import {protect} from "../middleware/auth.middleware.js";
 
 const router = Router();
 

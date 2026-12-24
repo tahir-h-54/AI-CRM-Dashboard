@@ -1,5 +1,5 @@
 import {Router} from "express";
-import {getLeads, getLead, createdLead, updateLead, deleteLead, reorderLead} from "../controllers/auth.controller";
+import {getLeads, getLead, createdLead, updateLead, deleteLead, reorderLead} from "../controllers/lead.controller.js"
 import {protect} from "../middleware/auth.middleware";
 
 const router = Router();
