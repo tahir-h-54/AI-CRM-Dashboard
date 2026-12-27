@@ -9,3 +9,5 @@ router.get("/status", aiStatus);
 router.post("/lead-summary", leadSummary);
 router.post("/generate-email", generateEmailDraft);
 router.post("/sales-insights", salesInsights);
+
+export default router;

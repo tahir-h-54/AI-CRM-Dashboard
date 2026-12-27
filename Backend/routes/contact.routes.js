@@ -1,5 +1,5 @@
 import {Router} from "express";
-import {getContacts, getContact, createdContact, updateContact, deleteContact} from "../controllers//contact.controller.js";
+import {getContacts, getContact, createContact, updateContact, deleteContact} from "../controllers//contact.controller.js";
 import {protect} from "../middleware/auth.middleware.js";
 
 const router = Router();

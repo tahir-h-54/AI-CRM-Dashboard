@@ -50,7 +50,7 @@ export const slaesInsights = asyncHandler(async(req, res) => {
         const leads = await Lead.find({owner: req.user._id});
         stats = buildPipelineStats(leads);
     }
-    const result = await generateSalesInsights(stats);
+    const result = await generateSalesInsight(stats);
     res.json({success: true, ...result});
 });
 
